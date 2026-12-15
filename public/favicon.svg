@@ -1,26 +1,26 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64">
   <defs>
     <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#241830"/>
-      <stop offset="100%" stop-color="#0F0914"/>
+      <stop offset="0%" stop-color="#8F1265"/>
+      <stop offset="100%" stop-color="#6E0A4C"/>
     </linearGradient>
     <linearGradient id="primary" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#FF7ACA"/>
-      <stop offset="100%" stop-color="#FF4DB8"/>
+      <stop offset="0%" stop-color="#FCEAF6"/>
+      <stop offset="100%" stop-color="#FFFFFF"/>
     </linearGradient>
     <linearGradient id="glowGrad" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#FF4DB8" stop-opacity="0.3"/>
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.3"/>
       <stop offset="100%" stop-color="#8F1265" stop-opacity="0"/>
     </linearGradient>
   </defs>
 
   <!-- Background Base Container -->
-  <rect width="64" height="64" rx="16" fill="url(#bg)" stroke="#FF4DB8" stroke-width="1.5" stroke-opacity="0.5"/>
+  <rect width="64" height="64" rx="16" fill="url(#bg)" stroke="#FFFFFF" stroke-width="1.5" stroke-opacity="0.5"/>
   <rect x="2" y="2" width="60" height="60" rx="14" fill="url(#glowGrad)"/>
 
   <!-- Network Circuit Accent -->
-  <circle cx="16" cy="16" r="2" fill="#FF4DB8" opacity="0.6"/>
-  <line x1="16" y1="16" x2="22" y2="16" stroke="#FF4DB8" stroke-width="1" opacity="0.4"/>
+  <circle cx="16" cy="16" r="2" fill="#FFFFFF" opacity="0.6"/>
+  <line x1="16" y1="16" x2="22" y2="16" stroke="#FFFFFF" stroke-width="1" opacity="0.4"/>
 
   <!-- Stylized "SR" Executive Monogram -->
   <g transform="translate(1, 1)">
@@ -42,6 +42,6 @@
   </g>
 
   <!-- Live Status Pulse Node (Dubai UAE Online) -->
-  <circle cx="51" cy="13" r="3.5" fill="#45B98B" stroke="#0F0914" stroke-width="1.5"/>
-  <circle cx="51" cy="13" r="5" fill="none" stroke="#45B98B" stroke-width="0.8" opacity="0.5"/>
+  <circle cx="51" cy="13" r="3.5" fill="#0D6B4A" stroke="#6E0A4C" stroke-width="1.5"/>
+  <circle cx="51" cy="13" r="5" fill="none" stroke="#0D6B4A" stroke-width="0.8" opacity="0.5"/>
 </svg>

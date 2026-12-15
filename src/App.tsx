@@ -17,7 +17,7 @@ export default function App() {
   const [isCvOpen, setIsCvOpen] = useState(false);
 
   return (
-    <div className="relative min-h-screen bg-[#0F0914] text-[#CBBBD9] selection:bg-[#8F1265] selection:text-white antialiased font-sans">
+    <div className="relative min-h-screen bg-[#FAF8FC] text-[#4D3F59] selection:bg-[#8F1265] selection:text-white antialiased font-sans">
       {/* Interactive Custom Cursor */}
       <CustomCursor />
 

@@ -211,8 +211,8 @@ export const Chatbot: React.FC = () => {
       {/* Floating Launcher Button at Bottom Left */}
       <div className="fixed bottom-4 sm:bottom-6 left-4 sm:left-6 z-50 no-print flex flex-col items-start">
         {!isOpen && (
-          <div className="mb-2 hidden sm:flex items-center gap-2 bg-[#191022]/95 border border-[#FF4DB8]/40 px-3 py-1.5 rounded-full shadow-[0_4px_20px_rgba(0,0,0,0.4)] backdrop-blur-md animate-bounce text-xs text-white font-mono">
-            <span className="w-2 h-2 rounded-full bg-[#45B98B] animate-pulse" />
+          <div className="mb-2 hidden sm:flex items-center gap-2 bg-[#FFFFFF]/95 border border-[#8F1265]/40 px-3 py-1.5 rounded-full shadow-[0_4px_20px_rgba(0,0,0,0.4)] backdrop-blur-md animate-bounce text-xs text-[#140E1A] font-mono">
+            <span className="w-2 h-2 rounded-full bg-[#0D6B4A] animate-pulse" />
             <span>Chat with Shariful's Assistant</span>
           </div>
         )}
@@ -221,15 +221,15 @@ export const Chatbot: React.FC = () => {
           id="chatbot-toggle-button"
           onClick={() => setIsOpen(!isOpen)}
           aria-label={isOpen ? 'Close chat assistant' : 'Open chat assistant'}
-          className="relative w-12 h-12 sm:w-14 sm:h-14 rounded-2xl bg-gradient-to-tr from-[#8F1265] to-[#8F1265] hover:from-[#E04CB0] hover:to-[#E04CB0] text-white flex items-center justify-center shadow-[0_0_25px_rgba(59,130,246,0.5)] border border-[#FF7ACA]/40 hover:scale-105 active:scale-95 transition-all cursor-pointer group"
+          className="relative w-12 h-12 sm:w-14 sm:h-14 rounded-2xl bg-gradient-to-tr from-[#8F1265] to-[#8F1265] hover:from-[#8F1265] hover:to-[#8F1265] text-[#140E1A] flex items-center justify-center shadow-[0_0_25px_rgba(143,18,101,0.5)] border border-[#8F1265]/40 hover:scale-105 active:scale-95 transition-all cursor-pointer group"
         >
           {isOpen ? (
-            <X className="w-5 h-5 sm:w-6 sm:h-6 text-white" />
+            <X className="w-5 h-5 sm:w-6 sm:h-6 text-[#140E1A]" />
           ) : (
             <>
-              <Bot className="w-6 h-6 sm:w-7 sm:h-7 text-white group-hover:rotate-6 transition-transform" />
+              <Bot className="w-6 h-6 sm:w-7 sm:h-7 text-[#140E1A] group-hover:rotate-6 transition-transform" />
               {unreadCount > 0 && (
-                <span className="absolute -top-1 -right-1 w-4 h-4 sm:w-5 sm:h-5 rounded-full bg-red-500 text-white font-mono text-[9px] sm:text-[10px] font-bold flex items-center justify-center border-2 border-[#0F0914] animate-pulse">
+                <span className="absolute -top-1 -right-1 w-4 h-4 sm:w-5 sm:h-5 rounded-full bg-red-500 text-white font-mono text-[9px] sm:text-[10px] font-bold flex items-center justify-center border-2 border-[#FAF8FC] animate-pulse">
                   {unreadCount}
                 </span>
               )}
@@ -242,28 +242,28 @@ export const Chatbot: React.FC = () => {
       {isOpen && (
         <div 
           id="chatbot-window-panel"
-          className="fixed bottom-18 sm:bottom-24 left-3 sm:left-6 z-50 w-[calc(100vw-1.5rem)] sm:w-[410px] max-h-[78vh] sm:max-h-[600px] h-[480px] sm:h-[520px] bg-[#0F0914]/95 border border-[#372547] rounded-2xl shadow-[0_20px_50px_rgba(0,0,0,0.8)] backdrop-blur-xl flex flex-col overflow-hidden animate-in fade-in slide-in-from-bottom-5 duration-200"
+          className="fixed bottom-18 sm:bottom-24 left-3 sm:left-6 z-50 w-[calc(100vw-1.5rem)] sm:w-[410px] max-h-[78vh] sm:max-h-[600px] h-[480px] sm:h-[520px] bg-[#FAF8FC]/95 border border-[#E2D8EC] rounded-2xl shadow-[0_20px_50px_rgba(0,0,0,0.8)] backdrop-blur-xl flex flex-col overflow-hidden animate-in fade-in slide-in-from-bottom-5 duration-200"
         >
           {/* Header */}
-          <div className="px-4 py-3.5 bg-[#191022]/90 border-b border-[#372547] flex items-center justify-between">
+          <div className="px-4 py-3.5 bg-[#FFFFFF]/90 border-b border-[#E2D8EC] flex items-center justify-between">
             <div className="flex items-center gap-3">
               <div className="relative">
-                <div className="w-9 h-9 rounded-xl bg-[#8F1265]/20 border border-[#FF4DB8]/40 flex items-center justify-center text-[#FF4DB8] shadow-[0_0_12px_rgba(59,130,246,0.3)]">
-                  <Bot className="w-5 h-5 text-[#FF4DB8]" />
+                <div className="w-9 h-9 rounded-xl bg-[#8F1265]/20 border border-[#8F1265]/40 flex items-center justify-center text-[#8F1265] shadow-[0_0_12px_rgba(143,18,101,0.3)]">
+                  <Bot className="w-5 h-5 text-[#8F1265]" />
                 </div>
-                <span className="absolute -bottom-0.5 -right-0.5 w-2.5 h-2.5 rounded-full bg-[#45B98B] border-2 border-[#241830]" />
+                <span className="absolute -bottom-0.5 -right-0.5 w-2.5 h-2.5 rounded-full bg-[#0D6B4A] border-2 border-[#E2D8EC]" />
               </div>
 
               <div>
                 <div className="flex items-center gap-1.5">
-                  <h3 className="font-display font-bold text-sm text-white">
+                  <h3 className="font-display font-bold text-sm text-[#140E1A]">
                     Shariful's Virtual Assistant
                   </h3>
-                  <span className="px-1.5 py-0.5 rounded text-[9px] font-mono bg-[#3D1030] text-[#FF4DB8] border border-[#6E0A4C]/40">
+                  <span className="px-1.5 py-0.5 rounded text-[9px] font-mono bg-[#FCEAF6] text-[#8F1265] border border-[#8F1265]/40">
                     AI
                   </span>
                 </div>
-                <p className="text-[11px] text-[#CBBBD9] font-mono">
+                <p className="text-[11px] text-[#4D3F59] font-mono">
                   ICT International &bull; Online
                 </p>
               </div>
@@ -273,7 +273,7 @@ export const Chatbot: React.FC = () => {
               <button
                 id="chatbot-close-button"
                 onClick={() => setIsOpen(false)}
-                className="w-8 h-8 rounded-lg text-[#CBBBD9] hover:text-white hover:bg-[#241830] flex items-center justify-center transition-colors"
+                className="w-8 h-8 rounded-lg text-[#4D3F59] hover:text-[#140E1A] hover:bg-[#F2ECF8] flex items-center justify-center transition-colors"
                 title="Minimize chat"
               >
                 <ChevronDown className="w-5 h-5" />
@@ -289,7 +289,7 @@ export const Chatbot: React.FC = () => {
                 className={`flex gap-2.5 ${msg.sender === 'user' ? 'justify-end' : 'justify-start'}`}
               >
                 {msg.sender === 'bot' && (
-                  <div className="w-7 h-7 rounded-lg bg-[#3D1030] border border-[#6E0A4C]/60 flex items-center justify-center text-[#FF4DB8] shrink-0 mt-0.5">
+                  <div className="w-7 h-7 rounded-lg bg-[#FCEAF6] border border-[#8F1265]/60 flex items-center justify-center text-[#8F1265] shrink-0 mt-0.5">
                     <Bot className="w-4 h-4" />
                   </div>
                 )}
@@ -297,8 +297,8 @@ export const Chatbot: React.FC = () => {
                 <div
                   className={`max-w-[85%] rounded-2xl px-3.5 py-2.5 leading-relaxed ${
                     msg.sender === 'user'
-                      ? 'bg-[#8F1265] text-white rounded-br-none shadow-[0_2px_10px_rgba(59,130,246,0.3)]'
-                      : 'bg-[#191022]/90 border border-[#372547]/90 text-[#FAF6FD] rounded-bl-none shadow-sm'
+                      ? 'bg-[#8F1265] text-white rounded-br-none shadow-[0_2px_10px_rgba(143,18,101,0.3)]'
+                      : 'bg-[#FFFFFF]/90 border border-[#E2D8EC]/90 text-[#140E1A] rounded-bl-none shadow-sm'
                   }`}
                 >
                   <div className="whitespace-pre-line break-words">
@@ -310,7 +310,7 @@ export const Chatbot: React.FC = () => {
                           {parts.map((part, partIdx) => {
                             if (part.startsWith('**') && part.endsWith('**')) {
                               return (
-                                <strong key={partIdx} className="font-semibold text-white">
+                                <strong key={partIdx} className="font-semibold text-[#140E1A]">
                                   {part.slice(2, -2)}
                                 </strong>
                               );
@@ -329,7 +329,7 @@ export const Chatbot: React.FC = () => {
                                     href={linkUrl}
                                     target="_blank"
                                     rel="noopener noreferrer"
-                                    className="text-[#FF4DB8] hover:text-[#FF7ACA] underline font-medium"
+                                    className="text-[#8F1265] hover:text-[#6E0A4C] underline font-medium"
                                   >
                                     {linkText}
                                   </a>
@@ -346,12 +346,12 @@ export const Chatbot: React.FC = () => {
 
                   {/* Action Button: When user or bot mentions agent/WhatsApp */}
                   {msg.actionType === 'agent' && (
-                    <div className="mt-3 pt-2.5 border-t border-[#372547]/80 space-y-2">
+                    <div className="mt-3 pt-2.5 border-t border-[#E2D8EC]/80 space-y-2">
                       <a
                         href={PERSONAL_INFO.whatsappUrl}
                         target="_blank"
                         rel="noopener noreferrer"
-                        className="w-full flex items-center justify-center gap-2 px-3 py-2 rounded-xl bg-[#0D6B4A] hover:bg-[#45B98B] text-white font-medium text-xs shadow-md transition-all font-mono"
+                        className="w-full flex items-center justify-center gap-2 px-3 py-2 rounded-xl bg-[#0D6B4A] hover:bg-[#0D6B4A] text-white font-medium text-xs shadow-md transition-all font-mono"
                       >
                         <Phone className="w-3.5 h-3.5" />
                         <span>Chat Directly on WhatsApp</span>
@@ -360,16 +360,16 @@ export const Chatbot: React.FC = () => {
 
                       <a
                         href={`mailto:${PERSONAL_INFO.email}`}
-                        className="w-full flex items-center justify-center gap-2 px-3 py-1.5 rounded-xl bg-[#241830] hover:bg-[#372547] text-[#FAF6FD] text-xs transition-colors font-mono"
+                        className="w-full flex items-center justify-center gap-2 px-3 py-1.5 rounded-xl bg-[#F2ECF8] hover:bg-[#E2D8EC] text-[#140E1A] text-xs transition-colors font-mono"
                       >
-                        <Mail className="w-3.5 h-3.5 text-[#FF4DB8]" />
+                        <Mail className="w-3.5 h-3.5 text-[#8F1265]" />
                         <span>Send Direct Email</span>
                         <ArrowRight className="w-3 h-3 ml-auto opacity-70" />
                       </a>
                     </div>
                   )}
 
-                  <div className={`text-[10px] font-mono mt-1 text-right ${msg.sender === 'user' ? 'text-[#FCEAF6]/70' : 'text-[#9B87AD]'}`}>
+                  <div className={`text-[10px] font-mono mt-1 text-right ${msg.sender === 'user' ? 'text-[#6E0A4C]/70' : 'text-[#6E5E7A]'}`}>
                     {msg.timestamp}
                   </div>
                 </div>
@@ -378,13 +378,13 @@ export const Chatbot: React.FC = () => {
 
             {isTyping && (
               <div className="flex gap-2.5 justify-start">
-                <div className="w-7 h-7 rounded-lg bg-[#3D1030] border border-[#6E0A4C]/60 flex items-center justify-center text-[#FF4DB8] shrink-0">
+                <div className="w-7 h-7 rounded-lg bg-[#FCEAF6] border border-[#8F1265]/60 flex items-center justify-center text-[#8F1265] shrink-0">
                   <Bot className="w-4 h-4" />
                 </div>
-                <div className="bg-[#191022] border border-[#372547] rounded-2xl rounded-bl-none px-4 py-3 flex items-center gap-1.5">
-                  <span className="w-1.5 h-1.5 rounded-full bg-[#FF4DB8] animate-bounce" />
-                  <span className="w-1.5 h-1.5 rounded-full bg-[#FF4DB8] animate-bounce [animation-delay:0.2s]" />
-                  <span className="w-1.5 h-1.5 rounded-full bg-[#FF4DB8] animate-bounce [animation-delay:0.4s]" />
+                <div className="bg-[#FFFFFF] border border-[#E2D8EC] rounded-2xl rounded-bl-none px-4 py-3 flex items-center gap-1.5">
+                  <span className="w-1.5 h-1.5 rounded-full bg-[#8F1265] animate-bounce" />
+                  <span className="w-1.5 h-1.5 rounded-full bg-[#8F1265] animate-bounce [animation-delay:0.2s]" />
+                  <span className="w-1.5 h-1.5 rounded-full bg-[#8F1265] animate-bounce [animation-delay:0.4s]" />
                 </div>
               </div>
             )}
@@ -393,12 +393,12 @@ export const Chatbot: React.FC = () => {
           </div>
 
           {/* Quick Prompts Carousel */}
-          <div className="px-3 py-2 bg-[#191022]/50 border-t border-[#372547]/60 flex gap-1.5 overflow-x-auto no-scrollbar">
+          <div className="px-3 py-2 bg-[#FFFFFF]/50 border-t border-[#E2D8EC]/60 flex gap-1.5 overflow-x-auto no-scrollbar">
             {quickPrompts.map((prompt, idx) => (
               <button
                 key={idx}
                 onClick={() => handleSendMessage(prompt.query)}
-                className="px-2.5 py-1 rounded-full bg-[#241830]/90 hover:bg-[#6E0A4C] hover:text-white text-[#E2D8EC] text-[11px] whitespace-nowrap transition-colors border border-[#4F3666] font-mono cursor-pointer shrink-0"
+                className="px-2.5 py-1 rounded-full bg-[#F2ECF8]/90 hover:bg-[#6E0A4C] hover:text-white text-[#4D3F59] text-[11px] whitespace-nowrap transition-colors border border-[#C8B8DA] font-mono cursor-pointer shrink-0"
               >
                 {prompt.label}
               </button>
@@ -406,7 +406,7 @@ export const Chatbot: React.FC = () => {
           </div>
 
           {/* Input Bar */}
-          <div className="p-3 bg-[#191022]/90 border-t border-[#372547]">
+          <div className="p-3 bg-[#FFFFFF]/90 border-t border-[#E2D8EC]">
             <form
               onSubmit={(e) => {
                 e.preventDefault();
@@ -421,7 +421,7 @@ export const Chatbot: React.FC = () => {
                 value={inputValue}
                 onChange={(e) => setInputValue(e.target.value)}
                 placeholder="Ask about projects, skills, or say 'talk to agent'..."
-                className="flex-1 bg-[#0F0914] border border-[#372547] focus:border-[#FF4DB8] rounded-xl px-3.5 py-2.5 text-xs text-white placeholder-[#9B87AD] focus:outline-none transition-colors"
+                className="flex-1 bg-[#FAF8FC] border border-[#E2D8EC] focus:border-[#8F1265] rounded-xl px-3.5 py-2.5 text-xs text-[#140E1A] placeholder-[#6E5E7A] focus:outline-none transition-colors"
               />
               <button
                 id="chatbot-send-button"

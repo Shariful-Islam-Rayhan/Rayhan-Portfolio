@@ -199,7 +199,7 @@ export const PROJECTS: ProjectItem[] = [
     role: "Senior IT Operations Lead & Systems Architect",
     highlights: ["Corporate IT Services Showcase", "High-Security Deployment", "Enterprise Infrastructure Integration"],
     badge: "Flagship Company",
-    previewGradient: "from-[#8F1265]/30 via-[#191022] to-[#0F0914]",
+    previewGradient: "from-[#8F1265]/30 via-[#FFFFFF] to-[#FAF8FC]",
     image: "https://images.unsplash.com/photo-1558494949-ef010cbdcc31?q=80&w=800&auto=format&fit=crop"
   },
   {
@@ -212,7 +212,7 @@ export const PROJECTS: ProjectItem[] = [
     role: "Full-Stack Web Architect",
     highlights: ["Ultra-fast page loads", "Fluid responsive layout", "Lead generation funnel"],
     badge: "Live Enterprise",
-    previewGradient: "from-[#8F1265]/30 via-[#191022] to-[#0F0914]",
+    previewGradient: "from-[#8F1265]/30 via-[#FFFFFF] to-[#FAF8FC]",
     image: "https://images.unsplash.com/photo-1460925895917-afdab827c52f?q=80&w=800&auto=format&fit=crop"
   },
   {
@@ -225,7 +225,7 @@ export const PROJECTS: ProjectItem[] = [
     role: "Lead Developer & Systems Engineer",
     highlights: ["Dynamic service discovery", "Modern dark aesthetics", "Server-level security"],
     badge: "Tech Platform",
-    previewGradient: "from-[#E04CB0]/30 via-[#191022] to-[#0F0914]",
+    previewGradient: "from-[#8F1265]/30 via-[#FFFFFF] to-[#FAF8FC]",
     image: "https://images.unsplash.com/photo-1518770660439-4636190af475?q=80&w=800&auto=format&fit=crop"
   },
   {
@@ -238,7 +238,7 @@ export const PROJECTS: ProjectItem[] = [
     role: "Full-Stack E-Commerce Developer",
     highlights: ["Fast shopping cart UX", "Mobile-first conversion", "Secure checkout integration"],
     badge: "European Store",
-    previewGradient: "from-[#8F1265]/25 via-[#191022] to-[#0F0914]",
+    previewGradient: "from-[#8F1265]/25 via-[#FFFFFF] to-[#FAF8FC]",
     image: "https://images.unsplash.com/photo-1441986300917-64674bd600d8?q=80&w=800&auto=format&fit=crop"
   },
   {
@@ -251,7 +251,7 @@ export const PROJECTS: ProjectItem[] = [
     role: "Web Engineer & Infrastructure Consultant",
     highlights: ["Heavy-industry portfolio grid", "Technical specifications display", "B2B contact pipelines"],
     badge: "Industrial B2B",
-    previewGradient: "from-[#372547]/40 via-[#191022] to-[#0F0914]",
+    previewGradient: "from-[#E2D8EC]/40 via-[#FFFFFF] to-[#FAF8FC]",
     image: "https://images.unsplash.com/photo-1581091226825-a6a2a5aee158?q=80&w=800&auto=format&fit=crop"
   },
   {
@@ -264,7 +264,7 @@ export const PROJECTS: ProjectItem[] = [
     role: "Full-Stack Development & Server Optimization",
     highlights: ["Instant search indexing", "Optimized order flow", "High traffic resilience"],
     badge: "Retail Market",
-    previewGradient: "from-[#E04CB0]/25 via-[#191022] to-[#0F0914]",
+    previewGradient: "from-[#8F1265]/25 via-[#FFFFFF] to-[#FAF8FC]",
     image: "https://images.unsplash.com/photo-1472851294608-062f824d29cc?q=80&w=800&auto=format&fit=crop"
   },
   {
@@ -277,7 +277,7 @@ export const PROJECTS: ProjectItem[] = [
     role: "Visual Architecture & Design Implementation",
     highlights: ["Iconic red-black visual system", "Advanced interactive styling", "High-conversion tech layout"],
     badge: "Design Benchmark",
-    previewGradient: "from-[#8F1265]/30 via-[#191022] to-[#0F0914]",
+    previewGradient: "from-[#8F1265]/30 via-[#FFFFFF] to-[#FAF8FC]",
     image: "https://images.unsplash.com/photo-1618005182384-a83a8bd57fbe?q=80&w=800&auto=format&fit=crop"
   },
   {
@@ -290,7 +290,7 @@ export const PROJECTS: ProjectItem[] = [
     role: "Front-End & Technical Consultant",
     highlights: ["Sleek cyber engineering feel", "High-tech interactive cards", "Speed benchmark scores"],
     badge: "AI Platform",
-    previewGradient: "from-[#E04CB0]/25 via-[#191022] to-[#0F0914]",
+    previewGradient: "from-[#8F1265]/25 via-[#FFFFFF] to-[#FAF8FC]",
     image: "https://images.unsplash.com/photo-1620712943543-bcc4688e7485?q=80&w=800&auto=format&fit=crop"
   },
   {
@@ -303,7 +303,7 @@ export const PROJECTS: ProjectItem[] = [
     role: "Full-Stack Web Developer",
     highlights: ["High-resolution visual displays", "VIP client inquiry pipeline", "Refined luxury interface"],
     badge: "Luxury Real Estate",
-    previewGradient: "from-[#660947]/25 via-[#191022] to-[#0F0914]",
+    previewGradient: "from-[#660947]/25 via-[#FFFFFF] to-[#FAF8FC]",
     image: "https://images.unsplash.com/photo-1600585154340-be6161a56a0c?q=80&w=800&auto=format&fit=crop"
   },
   {
@@ -316,7 +316,7 @@ export const PROJECTS: ProjectItem[] = [
     role: "Web Developer & Systems Administrator",
     highlights: ["Global logistics documentation", "Commodity product index", "Corporate trust branding"],
     badge: "International Trade",
-    previewGradient: "from-[#8F1265]/20 via-[#191022] to-[#0F0914]",
+    previewGradient: "from-[#8F1265]/20 via-[#FFFFFF] to-[#FAF8FC]",
     image: "https://images.unsplash.com/photo-1578575437130-527eed3abbec?q=80&w=800&auto=format&fit=crop"
   },
   {
@@ -329,7 +329,7 @@ export const PROJECTS: ProjectItem[] = [
     role: "E-Commerce Specialist & Web Developer",
     highlights: ["Artisan product storytelling", "Seamless checkout flow", "Mobile responsive styling"],
     badge: "Bespoke Leather",
-    previewGradient: "from-amber-600/20 via-[#191022] to-[#0F0914]",
+    previewGradient: "from-amber-600/20 via-[#FFFFFF] to-[#FAF8FC]",
     image: "https://images.unsplash.com/photo-1548036328-c9fa89d128fa?q=80&w=800&auto=format&fit=crop"
   }
 ];

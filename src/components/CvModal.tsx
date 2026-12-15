@@ -90,23 +90,23 @@ ${PERSONAL_INFO.languages.map(l => `• ${l.name}: ${l.level}`).join('\n')}
   };
 
   return (
-    <div className="fixed inset-0 z-50 flex items-center justify-center p-2 sm:p-4 md:p-6 overflow-y-auto bg-[#0F0914]/80 backdrop-blur-md">
+    <div className="fixed inset-0 z-50 flex items-center justify-center p-2 sm:p-4 md:p-6 overflow-y-auto bg-[#FAF8FC]/80 backdrop-blur-md">
       {/* Modal Card */}
       <div 
-        className="relative w-full max-w-4xl bg-[#0F0914] border border-[#372547] rounded-2xl shadow-[0_0_50px_rgba(59,130,246,0.2)] max-h-[92vh] flex flex-col overflow-hidden animate-in fade-in zoom-in-95 duration-200"
+        className="relative w-full max-w-4xl bg-[#FAF8FC] border border-[#E2D8EC] rounded-2xl shadow-[0_0_50px_rgba(143,18,101,0.2)] max-h-[92vh] flex flex-col overflow-hidden animate-in fade-in zoom-in-95 duration-200"
         onClick={(e) => e.stopPropagation()}
       >
         {/* Top Control Bar (Hidden on print) */}
-        <div className="no-print flex items-center justify-between px-4 sm:px-6 py-3 sm:py-4 border-b border-[#372547]/80 bg-[#191022]/60 backdrop-blur-md gap-2">
+        <div className="no-print flex items-center justify-between px-4 sm:px-6 py-3 sm:py-4 border-b border-[#E2D8EC]/80 bg-[#FFFFFF]/60 backdrop-blur-md gap-2">
           <div className="flex items-center gap-2.5 min-w-0">
-            <div className="w-8 h-8 sm:w-9 sm:h-9 rounded-xl border border-[#FF4DB8]/30 bg-[#3D1030]/40 text-[#FF4DB8] flex items-center justify-center shadow-[0_0_10px_rgba(59,130,246,0.2)] shrink-0">
+            <div className="w-8 h-8 sm:w-9 sm:h-9 rounded-xl border border-[#8F1265]/30 bg-[#FCEAF6]/40 text-[#8F1265] flex items-center justify-center shadow-[0_0_10px_rgba(143,18,101,0.2)] shrink-0">
               <FileText className="w-4 h-4" />
             </div>
             <div className="min-w-0 truncate">
-              <span className="font-display font-bold text-xs sm:text-sm text-white block truncate">
+              <span className="font-display font-bold text-xs sm:text-sm text-[#140E1A] block truncate">
                 Shariful Islam Rayhan &mdash; CV
               </span>
-              <span className="font-mono text-[10px] sm:text-xs text-[#CBBBD9] hidden sm:block">
+              <span className="font-mono text-[10px] sm:text-xs text-[#4D3F59] hidden sm:block">
                 Official Engineering Dossier
               </span>
             </div>
@@ -116,16 +116,16 @@ ${PERSONAL_INFO.languages.map(l => `• ${l.name}: ${l.level}`).join('\n')}
             <button
               onClick={handleCopyText}
               type="button"
-              className="px-2.5 sm:px-3 py-1.5 rounded-lg bg-[#241830]/60 border border-[#4F3666] text-[11px] sm:text-xs font-mono uppercase text-[#E2D8EC] hover:text-white hover:border-[#FF4DB8] transition-all flex items-center gap-1.5 cursor-pointer"
+              className="px-2.5 sm:px-3 py-1.5 rounded-lg bg-[#F2ECF8]/60 border border-[#C8B8DA] text-[11px] sm:text-xs font-mono uppercase text-[#4D3F59] hover:text-[#140E1A] hover:border-[#8F1265] transition-all flex items-center gap-1.5 cursor-pointer"
             >
-              {copied ? <Check className="w-3.5 h-3.5 text-[#FF4DB8]" /> : <Copy className="w-3.5 h-3.5 text-[#CBBBD9]" />}
+              {copied ? <Check className="w-3.5 h-3.5 text-[#8F1265]" /> : <Copy className="w-3.5 h-3.5 text-[#4D3F59]" />}
               <span>{copied ? 'Copied' : 'Copy'}</span>
             </button>
 
             <button
               onClick={handlePrint}
               type="button"
-              className="px-3 sm:px-4 py-1.5 rounded-lg bg-[#8F1265] hover:bg-[#6E0A4C] text-white font-semibold text-[11px] sm:text-xs tracking-wider transition-all flex items-center gap-1.5 cursor-pointer shadow-[0_0_15px_rgba(59,130,246,0.3)]"
+              className="px-3 sm:px-4 py-1.5 rounded-lg bg-[#8F1265] hover:bg-[#6E0A4C] text-white font-semibold text-[11px] sm:text-xs tracking-wider transition-all flex items-center gap-1.5 cursor-pointer shadow-[0_0_15px_rgba(143,18,101,0.3)]"
             >
               <Printer className="w-3.5 h-3.5" />
               <span>Print / PDF</span>
@@ -134,7 +134,7 @@ ${PERSONAL_INFO.languages.map(l => `• ${l.name}: ${l.level}`).join('\n')}
             <button
               onClick={onClose}
               type="button"
-              className="p-1.5 rounded-lg bg-[#241830]/60 border border-[#4F3666] hover:border-[#FF4DB8] text-[#CBBBD9] hover:text-white transition-all cursor-pointer"
+              className="p-1.5 rounded-lg bg-[#F2ECF8]/60 border border-[#C8B8DA] hover:border-[#8F1265] text-[#4D3F59] hover:text-[#140E1A] transition-all cursor-pointer"
               aria-label="Close CV Modal"
             >
               <X className="w-4 h-4 sm:w-5 sm:h-5" />
@@ -143,33 +143,33 @@ ${PERSONAL_INFO.languages.map(l => `• ${l.name}: ${l.level}`).join('\n')}
         </div>
 
         {/* Printable CV Document Content */}
-        <div className="cv-printable-area overflow-y-auto p-6 sm:p-10 text-[#FAF6FD] font-sans space-y-8 bg-[#0F0914]">
+        <div className="cv-printable-area overflow-y-auto p-6 sm:p-10 text-[#140E1A] font-sans space-y-8 bg-[#FAF8FC]">
           {/* Header */}
-          <div className="border-b border-[#372547]/80 pb-6">
+          <div className="border-b border-[#E2D8EC]/80 pb-6">
             <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-4">
               <div>
-                <h1 className="font-display font-bold text-2xl sm:text-3xl text-white tracking-tight">
+                <h1 className="font-display font-bold text-2xl sm:text-3xl text-[#140E1A] tracking-tight">
                   Shariful Islam Rayhan
                 </h1>
-                <p className="text-[#FF4DB8] font-mono font-semibold text-xs sm:text-sm uppercase tracking-wider mt-1">
+                <p className="text-[#8F1265] font-mono font-semibold text-xs sm:text-sm uppercase tracking-wider mt-1">
                   Senior IT Professional &bull; Full-Stack Developer &bull; Network Engineer
                 </p>
-                <div className="text-xs text-[#CBBBD9] font-mono mt-1">
+                <div className="text-xs text-[#4D3F59] font-mono mt-1">
                   Operations Lead &bull; ICT International LLC &bull; Dubai, UAE
                 </div>
               </div>
 
-              <div className="text-xs font-mono space-y-1 text-[#E2D8EC] sm:text-right">
+              <div className="text-xs font-mono space-y-1 text-[#4D3F59] sm:text-right">
                 <div className="flex items-center sm:justify-end gap-1.5">
-                  <Mail className="w-3.5 h-3.5 text-[#FF4DB8]" />
+                  <Mail className="w-3.5 h-3.5 text-[#8F1265]" />
                   <span>{PERSONAL_INFO.email}</span>
                 </div>
                 <div className="flex items-center sm:justify-end gap-1.5">
-                  <Phone className="w-3.5 h-3.5 text-[#FF4DB8]" />
+                  <Phone className="w-3.5 h-3.5 text-[#8F1265]" />
                   <span>{PERSONAL_INFO.whatsappNumber}</span>
                 </div>
                 <div className="flex items-center sm:justify-end gap-1.5">
-                  <MapPin className="w-3.5 h-3.5 text-[#FF4DB8]" />
+                  <MapPin className="w-3.5 h-3.5 text-[#8F1265]" />
                   <span>{PERSONAL_INFO.location}</span>
                 </div>
               </div>
@@ -178,34 +178,34 @@ ${PERSONAL_INFO.languages.map(l => `• ${l.name}: ${l.level}`).join('\n')}
 
           {/* Professional Summary */}
           <div>
-            <h2 className="text-xs font-mono uppercase tracking-wider text-[#FF4DB8] font-semibold mb-2 flex items-center gap-2">
+            <h2 className="text-xs font-mono uppercase tracking-wider text-[#8F1265] font-semibold mb-2 flex items-center gap-2">
               <span>// 01 Professional Summary</span>
-              <span className="flex-1 h-px bg-[#241830]/80" />
+              <span className="flex-1 h-px bg-[#F2ECF8]/80" />
             </h2>
-            <p className="text-sm text-[#CBBBD9] leading-relaxed">
+            <p className="text-sm text-[#4D3F59] leading-relaxed">
               {PERSONAL_INFO.extendedBio}
             </p>
           </div>
 
           {/* Experience */}
           <div>
-            <h2 className="text-xs font-mono uppercase tracking-wider text-[#FF4DB8] font-semibold mb-4 flex items-center gap-2">
+            <h2 className="text-xs font-mono uppercase tracking-wider text-[#8F1265] font-semibold mb-4 flex items-center gap-2">
               <span>// 02 Leadership &amp; Work Experience</span>
-              <span className="flex-1 h-px bg-[#241830]/80" />
+              <span className="flex-1 h-px bg-[#F2ECF8]/80" />
             </h2>
 
             <div className="space-y-4">
-              <div className="p-5 rounded-xl bg-[#191022]/60 border border-[#372547]/80">
+              <div className="p-5 rounded-xl bg-[#FFFFFF]/60 border border-[#E2D8EC]/80">
                 <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-1 mb-1">
-                  <div className="font-display font-bold text-base text-white">
+                  <div className="font-display font-bold text-base text-[#140E1A]">
                     Senior IT Professional &amp; Operations Lead
                   </div>
-                  <span className="font-mono text-xs uppercase text-[#FF4DB8] font-semibold">Present &bull; Dubai, UAE</span>
+                  <span className="font-mono text-xs uppercase text-[#8F1265] font-semibold">Present &bull; Dubai, UAE</span>
                 </div>
-                <div className="text-xs text-[#CBBBD9] font-mono mb-3">
+                <div className="text-xs text-[#4D3F59] font-mono mb-3">
                   ICT International LLC
                 </div>
-                <ul className="text-xs sm:text-sm text-[#E2D8EC] space-y-2 list-disc pl-4">
+                <ul className="text-xs sm:text-sm text-[#4D3F59] space-y-2 list-disc pl-4">
                   <li>Oversee enterprise-wide IT infrastructure, network uptime (99.98% SLA), and secure access systems.</li>
                   <li>Architect multi-vendor routing, VLAN segmentation, and perimeter firewalls using Cisco and MikroTik.</li>
                   <li>Manage Active Directory Domain Services, Windows Server clustering, and automated disaster recovery.</li>
@@ -213,17 +213,17 @@ ${PERSONAL_INFO.languages.map(l => `• ${l.name}: ${l.level}`).join('\n')}
                 </ul>
               </div>
 
-              <div className="p-5 rounded-xl bg-[#191022]/60 border border-[#372547]/80">
+              <div className="p-5 rounded-xl bg-[#FFFFFF]/60 border border-[#E2D8EC]/80">
                 <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-1 mb-1">
-                  <div className="font-display font-bold text-base text-white">
+                  <div className="font-display font-bold text-base text-[#140E1A]">
                     Full-Stack Web Architect &amp; Systems Engineer
                   </div>
-                  <span className="font-mono text-xs uppercase text-[#FF4DB8] font-semibold">UAE &amp; International Projects</span>
+                  <span className="font-mono text-xs uppercase text-[#8F1265] font-semibold">UAE &amp; International Projects</span>
                 </div>
-                <div className="text-xs text-[#CBBBD9] font-mono mb-3">
+                <div className="text-xs text-[#4D3F59] font-mono mb-3">
                   Enterprise Portals, E-Commerce &amp; AI Frameworks
                 </div>
-                <ul className="text-xs sm:text-sm text-[#E2D8EC] space-y-2 list-disc pl-4">
+                <ul className="text-xs sm:text-sm text-[#4D3F59] space-y-2 list-disc pl-4">
                   <li>Engineered 11+ production portals including e-commerce platforms (Vokre, Kirad, Wasti) and corporate hubs (Nextpath, Nexttech, Nextgenfe).</li>
                   <li>Developed high-conversion UI/UX workflows, modern state management, and optimized REST APIs.</li>
                   <li>Integrated secure payment gateways, international logistics, and automated order fulfillment.</li>
@@ -234,15 +234,15 @@ ${PERSONAL_INFO.languages.map(l => `• ${l.name}: ${l.level}`).join('\n')}
 
           {/* Certifications & Qualifications */}
           <div>
-            <h2 className="text-xs font-mono uppercase tracking-wider text-[#FF4DB8] font-semibold mb-3 flex items-center gap-2">
+            <h2 className="text-xs font-mono uppercase tracking-wider text-[#8F1265] font-semibold mb-3 flex items-center gap-2">
               <span>// 03 Professional Certifications</span>
-              <span className="flex-1 h-px bg-[#241830]/80" />
+              <span className="flex-1 h-px bg-[#F2ECF8]/80" />
             </h2>
             <div className="grid grid-cols-1 sm:grid-cols-2 gap-3">
               {CERTIFICATIONS.map((cert) => (
-                <div key={cert.id} className="p-3.5 rounded-xl bg-[#191022]/60 border border-[#372547]/80">
-                  <div className="font-bold text-xs text-white mb-0.5">{cert.title}</div>
-                  <div className="text-xs text-[#CBBBD9] font-mono">Issuer: {cert.issuer}</div>
+                <div key={cert.id} className="p-3.5 rounded-xl bg-[#FFFFFF]/60 border border-[#E2D8EC]/80">
+                  <div className="font-bold text-xs text-[#140E1A] mb-0.5">{cert.title}</div>
+                  <div className="text-xs text-[#4D3F59] font-mono">Issuer: {cert.issuer}</div>
                 </div>
               ))}
             </div>
@@ -251,30 +251,30 @@ ${PERSONAL_INFO.languages.map(l => `• ${l.name}: ${l.level}`).join('\n')}
           {/* Education & Languages */}
           <div className="grid grid-cols-1 sm:grid-cols-2 gap-6 pt-2">
             <div>
-              <h2 className="text-xs font-mono uppercase tracking-wider text-[#FF4DB8] font-semibold mb-2 flex items-center gap-2">
+              <h2 className="text-xs font-mono uppercase tracking-wider text-[#8F1265] font-semibold mb-2 flex items-center gap-2">
                 <span>// 04 Education</span>
-                <span className="flex-1 h-px bg-[#241830]/80" />
+                <span className="flex-1 h-px bg-[#F2ECF8]/80" />
               </h2>
-              <div className="p-4 rounded-xl bg-[#191022]/60 border border-[#372547]/80">
-                <div className="font-bold text-sm text-white">
+              <div className="p-4 rounded-xl bg-[#FFFFFF]/60 border border-[#E2D8EC]/80">
+                <div className="font-bold text-sm text-[#140E1A]">
                   {PERSONAL_INFO.education.degree}
                 </div>
-                <div className="text-xs text-[#CBBBD9] mt-1">
+                <div className="text-xs text-[#4D3F59] mt-1">
                   Focus: {PERSONAL_INFO.education.focus}
                 </div>
               </div>
             </div>
 
             <div>
-              <h2 className="text-xs font-mono uppercase tracking-wider text-[#FF4DB8] font-semibold mb-2 flex items-center gap-2">
+              <h2 className="text-xs font-mono uppercase tracking-wider text-[#8F1265] font-semibold mb-2 flex items-center gap-2">
                 <span>// 05 Languages</span>
-                <span className="flex-1 h-px bg-[#241830]/80" />
+                <span className="flex-1 h-px bg-[#F2ECF8]/80" />
               </h2>
-              <div className="p-4 rounded-xl bg-[#191022]/60 border border-[#372547]/80 space-y-2">
+              <div className="p-4 rounded-xl bg-[#FFFFFF]/60 border border-[#E2D8EC]/80 space-y-2">
                 {PERSONAL_INFO.languages.map((l, idx) => (
                   <div key={idx} className="flex justify-between text-xs">
-                    <span className="font-medium text-white">{l.name}</span>
-                    <span className="text-[#CBBBD9] font-mono text-[11px] uppercase">{l.level}</span>
+                    <span className="font-medium text-[#140E1A]">{l.name}</span>
+                    <span className="text-[#4D3F59] font-mono text-[11px] uppercase">{l.level}</span>
                   </div>
                 ))}
               </div>

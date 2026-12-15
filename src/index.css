@@ -5,30 +5,32 @@
     --font-sans: 'Archivo', system-ui, -apple-system, sans-serif;
     --font-display: 'Archivo', system-ui, -apple-system, sans-serif;
     --font-mono: 'IBM Plex Mono', ui-monospace, monospace;
-    --color-bg: #0F0914;
-    --color-surface: #191022;
-    --color-surface-subtle: #241830;
-    --color-text: #FAF6FD;
-    --color-text-secondary: #CBBBD9;
-    --color-text-muted: #9B87AD;
-    --color-line: #372547;
-    --color-line-strong: #4F3666;
-    --color-brand: #FF4DB8;
-    --color-brand-dark: #FF7ACA;
-    --color-brand-soft: #3D1030;
+    --color-bg: #FAF8FC;
+    --color-surface: #FFFFFF;
+    --color-surface-subtle: #F2ECF8;
+    --color-text: #140E1A;
+    --color-text-secondary: #4D3F59;
+    --color-text-muted: #6E5E7A;
+    --color-line: #E2D8EC;
+    --color-line-strong: #C8B8DA;
+    --color-brand: #8F1265;
+    --color-brand-dark: #6E0A4C;
+    --color-brand-soft: #FCEAF6;
     --btn-primary-bg: #8F1265;
     --btn-primary-hover: #6E0A4C;
+    --btn-primary-fg: #FFFFFF;
+    --btn-glow: rgba(143, 18, 101, 0.24);
   }
 
   body {
     font-family: var(--font-sans);
-    background-color: #0F0914;
-    color: #CBBBD9;
+    background-color: #FAF8FC;
+    color: #4D3F59;
   }
 
   h1, h2, h3, h4, .font-display {
     font-family: var(--font-display);
-    color: #FAF6FD;
+    color: #140E1A;
     letter-spacing: -0.025em;
   }
 
@@ -37,43 +39,43 @@
   }
 }
 
-/* Custom Sleek Magenta Scrollbar */
+/* Custom Sleek Light Magenta Scrollbar */
 ::-webkit-scrollbar {
   width: 6px;
 }
 ::-webkit-scrollbar-track {
-  background: #0F0914;
+  background: #FAF8FC;
 }
 ::-webkit-scrollbar-thumb {
-  background: #372547;
+  background: #C8B8DA;
   border-radius: 3px;
 }
 ::-webkit-scrollbar-thumb:hover {
-  background: #FF4DB8;
+  background: #8F1265;
 }
 
-/* Sleek Tech Grid Utilities */
+/* Clean Architectural Grid Utilities */
 .bg-grid-pattern {
   background-size: 36px 36px;
   background-image:
-    linear-gradient(to right, rgba(250, 246, 253, 0.03) 1px, transparent 1px),
-    linear-gradient(to bottom, rgba(250, 246, 253, 0.03) 1px, transparent 1px);
+    linear-gradient(to right, rgba(20, 14, 26, 0.04) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(20, 14, 26, 0.04) 1px, transparent 1px);
 }
 
 .bg-grid-blue-pattern {
   background-size: 40px 40px;
   background-image:
-    linear-gradient(to right, rgba(255, 77, 184, 0.05) 1px, transparent 1px),
-    linear-gradient(to bottom, rgba(255, 77, 184, 0.05) 1px, transparent 1px);
+    linear-gradient(to right, rgba(143, 18, 101, 0.05) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(143, 18, 101, 0.05) 1px, transparent 1px);
 }
 
-/* Magenta Glow Accents */
+/* Restrained Magenta Elevation */
 .blue-glow {
-  box-shadow: 0 0 30px -5px rgba(143, 18, 101, 0.45);
+  box-shadow: 0 10px 30px rgba(143, 18, 101, 0.20);
 }
 
 .blue-glow-subtle {
-  box-shadow: 0 0 20px -3px rgba(255, 77, 184, 0.22);
+  box-shadow: 0 6px 20px rgba(143, 18, 101, 0.10);
 }
 
 /* Print Styles for Download CV */

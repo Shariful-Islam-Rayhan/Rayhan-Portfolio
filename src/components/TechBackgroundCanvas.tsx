@@ -76,9 +76,9 @@ export const TechBackgroundCanvas: React.FC = () => {
         gradientY,
         500
       );
-      radialGlow.addColorStop(0, 'rgba(255, 77, 184, 0.06)');
-      radialGlow.addColorStop(0.5, 'rgba(143, 18, 101, 0.02)');
-      radialGlow.addColorStop(1, 'rgba(15, 9, 20, 0)');
+      radialGlow.addColorStop(0, 'rgba(143, 18, 101, 0.045)');
+      radialGlow.addColorStop(0.5, 'rgba(252, 234, 246, 0.25)');
+      radialGlow.addColorStop(1, 'rgba(250, 248, 252, 0)');
       ctx.fillStyle = radialGlow;
       ctx.fillRect(0, 0, width, height);
 
@@ -99,9 +99,9 @@ export const TechBackgroundCanvas: React.FC = () => {
         // Draw particle
         ctx.beginPath();
         ctx.arc(p.x, p.y, p.radius, 0, Math.PI * 2);
-        ctx.fillStyle = `rgba(255, 77, 184, ${Math.max(0.12, currentAlpha)})`;
-        ctx.shadowBlur = 8;
-        ctx.shadowColor = 'rgba(255, 77, 184, 0.6)';
+        ctx.fillStyle = `rgba(143, 18, 101, ${Math.max(0.06, currentAlpha * 0.28)})`;
+        ctx.shadowBlur = 0;
+        ctx.shadowColor = 'rgba(143, 18, 101, 0.15)';
         ctx.fill();
         ctx.shadowBlur = 0;
 
@@ -117,7 +117,7 @@ export const TechBackgroundCanvas: React.FC = () => {
             ctx.moveTo(p.x, p.y);
             ctx.lineTo(p2.x, p2.y);
             const lineAlpha = (1 - dist / 130) * 0.18;
-            ctx.strokeStyle = `rgba(255, 77, 184, ${lineAlpha})`;
+            ctx.strokeStyle = `rgba(143, 18, 101, ${lineAlpha * 0.45})`;
             ctx.lineWidth = 0.8;
             ctx.stroke();
           }
