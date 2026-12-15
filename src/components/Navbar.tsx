@@ -49,8 +49,8 @@ export const Navbar: React.FC<NavbarProps> = ({ onOpenCv }) => {
       id="main-navbar"
       className={`fixed top-0 left-0 right-0 z-40 transition-all duration-300 no-print ${
         scrolled
-          ? 'bg-[#0B0F19]/95 backdrop-blur-xl border-b border-slate-800/80 py-3 shadow-[0_10px_30px_rgba(0,0,0,0.5)]'
-          : 'bg-[#0B0F19]/80 backdrop-blur-md py-4 border-b border-slate-800/50'
+          ? 'bg-[#0F0914]/95 backdrop-blur-xl border-b border-[#372547]/80 py-3 shadow-[0_10px_30px_rgba(0,0,0,0.5)]'
+          : 'bg-[#0F0914]/80 backdrop-blur-md py-4 border-b border-[#372547]/50'
       }`}
     >
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
@@ -61,19 +61,19 @@ export const Navbar: React.FC<NavbarProps> = ({ onOpenCv }) => {
             id="brand-logo-link"
             className="group flex items-center gap-2.5 focus:outline-none min-w-0"
           >
-            <div className="w-8 h-8 rounded-lg bg-blue-600/20 border border-blue-500/40 flex items-center justify-center text-blue-400 font-bold text-xs shrink-0 shadow-[0_0_12px_rgba(59,130,246,0.2)] group-hover:border-blue-400 transition-colors font-mono">
+            <div className="w-8 h-8 rounded-lg bg-[#8F1265]/20 border border-[#FF4DB8]/40 flex items-center justify-center text-[#FF4DB8] font-bold text-xs shrink-0 shadow-[0_0_12px_rgba(59,130,246,0.2)] group-hover:border-[#FF7ACA] transition-colors font-mono">
               SR
             </div>
             <div className="flex flex-col min-w-0">
-              <span className="text-sm sm:text-base font-bold tracking-tight text-white font-display whitespace-nowrap group-hover:text-blue-400 transition-colors">
-                Shariful Islam <span className="text-blue-400">Rayhan</span>
+              <span className="text-sm sm:text-base font-bold tracking-tight text-white font-display whitespace-nowrap group-hover:text-[#FF4DB8] transition-colors">
+                Shariful Islam <span className="text-[#FF4DB8]">Rayhan</span>
               </span>
-              <span className="text-[10px] font-mono text-[#94A3B8] hidden sm:inline-block tracking-wider uppercase -mt-0.5">
+              <span className="text-[10px] font-mono text-[#CBBBD9] hidden sm:inline-block tracking-wider uppercase -mt-0.5">
                 Senior IT Leadership
               </span>
             </div>
-            <span className="hidden xl:inline-flex items-center gap-1.5 px-2.5 py-0.5 rounded-full border border-blue-500/30 bg-blue-950/40 text-[10px] font-mono tracking-wider text-blue-400 uppercase font-semibold ml-1">
-              <Activity className="w-2.5 h-2.5 animate-pulse text-blue-400" />
+            <span className="hidden xl:inline-flex items-center gap-1.5 px-2.5 py-0.5 rounded-full border border-[#FF4DB8]/30 bg-[#3D1030]/40 text-[10px] font-mono tracking-wider text-[#FF4DB8] uppercase font-semibold ml-1">
+              <Activity className="w-2.5 h-2.5 animate-pulse text-[#FF4DB8]" />
               <span>DUBAI // ICT</span>
             </span>
           </a>
@@ -89,8 +89,8 @@ export const Navbar: React.FC<NavbarProps> = ({ onOpenCv }) => {
                   href={link.href}
                   className={`transition-colors py-1 ${
                     isActive
-                      ? 'text-blue-400 border-b-2 border-blue-500 font-bold'
-                      : 'text-slate-400 hover:text-white'
+                      ? 'text-[#FF4DB8] border-b-2 border-[#FF4DB8] font-bold'
+                      : 'text-[#CBBBD9] hover:text-white'
                   }`}
                 >
                   {link.name}
@@ -105,9 +105,9 @@ export const Navbar: React.FC<NavbarProps> = ({ onOpenCv }) => {
               id="navbar-cv-btn"
               onClick={onOpenCv}
               type="button"
-              className="px-4 py-2 rounded-lg border border-slate-700 bg-slate-800/50 text-slate-200 font-semibold uppercase tracking-wider text-xs hover:border-blue-500 hover:text-white transition-all flex items-center gap-1.5 cursor-pointer"
+              className="px-4 py-2 rounded-lg border border-[#4F3666] bg-[#241830]/50 text-[#FAF6FD] font-semibold uppercase tracking-wider text-xs hover:border-[#FF4DB8] hover:text-white transition-all flex items-center gap-1.5 cursor-pointer"
             >
-              <FileText className="w-3.5 h-3.5 text-blue-400" />
+              <FileText className="w-3.5 h-3.5 text-[#FF4DB8]" />
               <span>CV</span>
             </button>
 
@@ -116,7 +116,7 @@ export const Navbar: React.FC<NavbarProps> = ({ onOpenCv }) => {
               href={PERSONAL_INFO.whatsappUrl}
               target="_blank"
               rel="noopener noreferrer"
-              className="px-4 py-2 rounded-lg bg-blue-600 hover:bg-blue-500 text-white font-semibold uppercase tracking-wider text-xs transition-all flex items-center gap-1.5 shadow-[0_0_20px_rgba(59,130,246,0.35)] cursor-pointer"
+              className="px-4 py-2 rounded-lg bg-[#8F1265] hover:bg-[#6E0A4C] text-white font-semibold uppercase tracking-wider text-xs transition-all flex items-center gap-1.5 shadow-[0_0_20px_rgba(59,130,246,0.35)] cursor-pointer"
             >
               <MessageSquare className="w-3.5 h-3.5" />
               <span>Contact</span>
@@ -130,10 +130,10 @@ export const Navbar: React.FC<NavbarProps> = ({ onOpenCv }) => {
               id="navbar-mobile-toggle"
               type="button"
               onClick={() => setMobileMenuOpen(!mobileMenuOpen)}
-              className="p-2 rounded-lg border border-slate-800 bg-slate-900 text-slate-300 hover:text-white hover:border-blue-500 focus:outline-none"
+              className="p-2 rounded-lg border border-[#372547] bg-[#191022] text-[#E2D8EC] hover:text-white hover:border-[#FF4DB8] focus:outline-none"
               aria-label="Toggle Navigation Menu"
             >
-              {mobileMenuOpen ? <X className="w-5 h-5 text-blue-400" /> : <Menu className="w-5 h-5" />}
+              {mobileMenuOpen ? <X className="w-5 h-5 text-[#FF4DB8]" /> : <Menu className="w-5 h-5" />}
             </button>
           </div>
         </div>
@@ -141,36 +141,36 @@ export const Navbar: React.FC<NavbarProps> = ({ onOpenCv }) => {
 
       {/* Mobile Menu Drawer */}
       {mobileMenuOpen && (
-        <div className="md:hidden bg-[#0F172A] border-b border-slate-800 px-4 pt-4 pb-6 space-y-4 mt-2 animate-in fade-in duration-200">
+        <div className="md:hidden bg-[#191022] border-b border-[#372547] px-4 pt-4 pb-6 space-y-4 mt-2 animate-in fade-in duration-200">
           <div className="grid grid-cols-2 gap-2">
             {navLinks.map((link) => (
               <a
                 key={link.id}
                 href={link.href}
                 onClick={() => setMobileMenuOpen(false)}
-                className="p-2.5 rounded-lg text-xs uppercase tracking-wider font-semibold border border-slate-800 bg-slate-900/60 text-slate-300 hover:text-blue-400 hover:border-blue-500 transition-colors"
+                className="p-2.5 rounded-lg text-xs uppercase tracking-wider font-semibold border border-[#372547] bg-[#191022]/60 text-[#E2D8EC] hover:text-[#FF7ACA] hover:border-[#FF4DB8] transition-colors"
               >
                 {link.name}
               </a>
             ))}
           </div>
 
-          <div className="pt-3 border-t border-slate-800 flex flex-col gap-2">
+          <div className="pt-3 border-t border-[#372547] flex flex-col gap-2">
             <button
               onClick={() => {
                 setMobileMenuOpen(false);
                 onOpenCv();
               }}
-              className="w-full py-3 rounded-lg border border-slate-700 bg-slate-800/80 text-white font-semibold uppercase tracking-wider text-xs hover:border-blue-500 flex items-center justify-center gap-2"
+              className="w-full py-3 rounded-lg border border-[#4F3666] bg-[#241830]/80 text-white font-semibold uppercase tracking-wider text-xs hover:border-[#FF4DB8] flex items-center justify-center gap-2"
             >
-              <FileText className="w-4 h-4 text-blue-400" />
+              <FileText className="w-4 h-4 text-[#FF4DB8]" />
               Download &amp; View CV
             </button>
             <a
               href={PERSONAL_INFO.whatsappUrl}
               target="_blank"
               rel="noopener noreferrer"
-              className="w-full py-3 rounded-lg bg-blue-600 hover:bg-blue-500 text-white font-semibold uppercase tracking-wider text-xs flex items-center justify-center gap-2 shadow-[0_0_20px_rgba(59,130,246,0.35)]"
+              className="w-full py-3 rounded-lg bg-[#8F1265] hover:bg-[#6E0A4C] text-white font-semibold uppercase tracking-wider text-xs flex items-center justify-center gap-2 shadow-[0_0_20px_rgba(59,130,246,0.35)]"
             >
               <MessageSquare className="w-4 h-4" />
               Connect on WhatsApp

@@ -66,21 +66,21 @@ export const ContactSection: React.FC = () => {
     <section id="contact" className="relative py-24 overflow-hidden">
       {/* Background Accent */}
       <div className="absolute inset-0 bg-grid-blue-pattern opacity-25 pointer-events-none" />
-      <div className="absolute bottom-0 right-1/4 w-96 h-96 bg-blue-600/5 rounded-full blur-[140px] pointer-events-none" />
+      <div className="absolute bottom-0 right-1/4 w-96 h-96 bg-[#8F1265]/5 rounded-full blur-[140px] pointer-events-none" />
 
       <div className="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         {/* Section Header */}
         <div className="text-center max-w-3xl mx-auto mb-14">
-          <div className="text-xs uppercase tracking-widest font-semibold text-blue-400 mb-2 font-mono">
+          <div className="text-xs uppercase tracking-widest font-semibold text-[#FF4DB8] mb-2 font-mono">
             // Immediate Transmission
           </div>
           <h2 className="font-display font-bold text-3xl sm:text-4xl md:text-5xl text-white tracking-tight mb-4">
             Initiate Contact &amp; <br />
-            <span className="text-transparent bg-clip-text bg-gradient-to-r from-blue-400 to-indigo-400">
+            <span className="text-transparent bg-clip-text bg-gradient-to-r from-[#FF4DB8] to-[#FF7ACA]">
               Direct Inquiries
             </span>
           </h2>
-          <p className="text-[#94A3B8] text-base sm:text-lg leading-relaxed">
+          <p className="text-[#CBBBD9] text-base sm:text-lg leading-relaxed">
             Leading IT operations at ICT International LLC in Dubai. Ready to discuss enterprise network architecture, infrastructure modernization, or full-stack web builds.
           </p>
         </div>
@@ -90,26 +90,26 @@ export const ContactSection: React.FC = () => {
           {/* Left Info Column */}
           <div className="lg:col-span-5 space-y-6">
             {/* Quick Contact Cards */}
-            <div className="p-6 sm:p-8 rounded-2xl bg-slate-900/60 border border-slate-800/80 backdrop-blur-md">
+            <div className="p-6 sm:p-8 rounded-2xl bg-[#191022]/60 border border-[#372547]/80 backdrop-blur-md">
               <h3 className="font-display font-bold text-lg text-white mb-6 flex items-center gap-2.5">
                 <span>Official Direct Channels</span>
-                <span className="w-2 h-2 rounded-full bg-blue-500 animate-pulse" />
+                <span className="w-2 h-2 rounded-full bg-[#E04CB0] animate-pulse" />
               </h3>
 
               {/* Email Card */}
-              <div className="p-4 rounded-xl bg-slate-950/60 border border-slate-800/80 mb-4 hover:border-blue-500/60 transition-all">
+              <div className="p-4 rounded-xl bg-[#0F0914]/60 border border-[#372547]/80 mb-4 hover:border-[#FF4DB8]/60 transition-all">
                 <div className="flex items-center justify-between gap-3">
                   <div className="flex items-center gap-3">
-                    <div className="w-10 h-10 rounded-xl border border-blue-500/30 bg-blue-950/40 text-blue-400 flex items-center justify-center shadow-[0_0_10px_rgba(59,130,246,0.2)]">
+                    <div className="w-10 h-10 rounded-xl border border-[#FF4DB8]/30 bg-[#3D1030]/40 text-[#FF4DB8] flex items-center justify-center shadow-[0_0_10px_rgba(59,130,246,0.2)]">
                       <Mail className="w-5 h-5" />
                     </div>
                     <div>
-                      <div className="font-mono text-xs text-[#94A3B8] uppercase tracking-wider">
+                      <div className="font-mono text-xs text-[#CBBBD9] uppercase tracking-wider">
                         Official Email
                       </div>
                       <a
                         href={`mailto:${PERSONAL_INFO.email}`}
-                        className="text-xs sm:text-sm font-semibold text-white hover:text-blue-400 transition-colors break-all"
+                        className="text-xs sm:text-sm font-semibold text-white hover:text-[#FF7ACA] transition-colors break-all"
                       >
                         {PERSONAL_INFO.email}
                       </a>
@@ -119,29 +119,29 @@ export const ContactSection: React.FC = () => {
                     onClick={handleCopyEmail}
                     type="button"
                     title="Copy Email"
-                    className="p-2 rounded-lg bg-slate-800/80 hover:bg-slate-700 text-slate-300 hover:text-white transition-colors cursor-pointer"
+                    className="p-2 rounded-lg bg-[#241830]/80 hover:bg-[#372547] text-[#E2D8EC] hover:text-white transition-colors cursor-pointer"
                   >
-                    {copiedEmail ? <Check className="w-4 h-4 text-blue-400" /> : <Copy className="w-4 h-4" />}
+                    {copiedEmail ? <Check className="w-4 h-4 text-[#FF4DB8]" /> : <Copy className="w-4 h-4" />}
                   </button>
                 </div>
               </div>
 
               {/* WhatsApp / Phone Card */}
-              <div className="p-4 rounded-xl bg-slate-950/60 border border-slate-800/80 mb-6 hover:border-blue-500/60 transition-all">
+              <div className="p-4 rounded-xl bg-[#0F0914]/60 border border-[#372547]/80 mb-6 hover:border-[#FF4DB8]/60 transition-all">
                 <div className="flex items-center justify-between gap-3">
                   <div className="flex items-center gap-3">
-                    <div className="w-10 h-10 rounded-xl border border-blue-500/30 bg-blue-950/40 text-blue-400 flex items-center justify-center shadow-[0_0_10px_rgba(59,130,246,0.2)]">
+                    <div className="w-10 h-10 rounded-xl border border-[#FF4DB8]/30 bg-[#3D1030]/40 text-[#FF4DB8] flex items-center justify-center shadow-[0_0_10px_rgba(59,130,246,0.2)]">
                       <Phone className="w-5 h-5" />
                     </div>
                     <div>
-                      <div className="font-mono text-xs text-[#94A3B8] uppercase tracking-wider">
+                      <div className="font-mono text-xs text-[#CBBBD9] uppercase tracking-wider">
                         Phone / WhatsApp
                       </div>
                       <a
                         href={PERSONAL_INFO.whatsappUrl}
                         target="_blank"
                         rel="noopener noreferrer"
-                        className="text-xs sm:text-sm font-semibold text-white hover:text-blue-400 transition-colors"
+                        className="text-xs sm:text-sm font-semibold text-white hover:text-[#FF7ACA] transition-colors"
                       >
                         {PERSONAL_INFO.whatsappNumber}
                       </a>
@@ -151,9 +151,9 @@ export const ContactSection: React.FC = () => {
                     onClick={handleCopyPhone}
                     type="button"
                     title="Copy Phone"
-                    className="p-2 rounded-lg bg-slate-800/80 hover:bg-slate-700 text-slate-300 hover:text-white transition-colors cursor-pointer"
+                    className="p-2 rounded-lg bg-[#241830]/80 hover:bg-[#372547] text-[#E2D8EC] hover:text-white transition-colors cursor-pointer"
                   >
-                    {copiedPhone ? <Check className="w-4 h-4 text-blue-400" /> : <Copy className="w-4 h-4" />}
+                    {copiedPhone ? <Check className="w-4 h-4 text-[#FF4DB8]" /> : <Copy className="w-4 h-4" />}
                   </button>
                 </div>
               </div>
@@ -163,7 +163,7 @@ export const ContactSection: React.FC = () => {
                 href={PERSONAL_INFO.whatsappUrl}
                 target="_blank"
                 rel="noopener noreferrer"
-                className="w-full py-3.5 px-6 font-semibold text-xs tracking-wider uppercase bg-blue-600 hover:bg-blue-500 text-white rounded-xl transition-all flex items-center justify-center gap-2 shadow-[0_0_20px_rgba(59,130,246,0.3)] hover:shadow-[0_0_30px_rgba(59,130,246,0.5)] cursor-pointer"
+                className="w-full py-3.5 px-6 font-semibold text-xs tracking-wider uppercase bg-[#8F1265] hover:bg-[#6E0A4C] text-white rounded-xl transition-all flex items-center justify-center gap-2 shadow-[0_0_20px_rgba(59,130,246,0.3)] hover:shadow-[0_0_30px_rgba(59,130,246,0.5)] cursor-pointer"
               >
                 <MessageSquare className="w-4 h-4" />
                 <span>Open Instant WhatsApp</span>
@@ -172,8 +172,8 @@ export const ContactSection: React.FC = () => {
             </div>
 
             {/* Social Media Profiles Card */}
-            <div className="p-6 sm:p-7 rounded-2xl bg-slate-900/60 border border-slate-800/80 backdrop-blur-md">
-              <div className="font-mono text-xs text-blue-400 uppercase tracking-wider mb-4 font-semibold">
+            <div className="p-6 sm:p-7 rounded-2xl bg-[#191022]/60 border border-[#372547]/80 backdrop-blur-md">
+              <div className="font-mono text-xs text-[#FF4DB8] uppercase tracking-wider mb-4 font-semibold">
                 // Verified Social Profiles
               </div>
               <div className="grid grid-cols-3 gap-3">
@@ -183,9 +183,9 @@ export const ContactSection: React.FC = () => {
                     href={social.url}
                     target="_blank"
                     rel="noopener noreferrer"
-                    className="p-3.5 rounded-xl bg-slate-950/60 border border-slate-800/80 hover:border-blue-500/60 hover:text-white text-[#94A3B8] transition-all flex flex-col items-center justify-center gap-2 group"
+                    className="p-3.5 rounded-xl bg-[#0F0914]/60 border border-[#372547]/80 hover:border-[#FF4DB8]/60 hover:text-white text-[#CBBBD9] transition-all flex flex-col items-center justify-center gap-2 group"
                   >
-                    <div className="text-slate-400 group-hover:text-blue-400 transition-colors">
+                    <div className="text-[#CBBBD9] group-hover:text-[#FF4DB8] transition-colors">
                       {getSocialIcon(social.name)}
                     </div>
                     <span className="text-xs font-mono font-medium uppercase">
@@ -197,34 +197,34 @@ export const ContactSection: React.FC = () => {
             </div>
 
             {/* Dubai Operational Status */}
-            <div className="p-4 rounded-xl bg-slate-950/60 border border-slate-800/80 flex items-center justify-between text-xs font-mono text-[#94A3B8]">
+            <div className="p-4 rounded-xl bg-[#0F0914]/60 border border-[#372547]/80 flex items-center justify-between text-xs font-mono text-[#CBBBD9]">
               <div className="flex items-center gap-2">
-                <MapPin className="w-4 h-4 text-blue-400" />
+                <MapPin className="w-4 h-4 text-[#FF4DB8]" />
                 <span className="uppercase text-xs">Dubai Internet City / UAE</span>
               </div>
               <div className="flex items-center gap-1.5 text-white font-semibold">
-                <Clock className="w-3.5 h-3.5 text-blue-400" />
+                <Clock className="w-3.5 h-3.5 text-[#FF4DB8]" />
                 <span>UTC+4 GST</span>
               </div>
             </div>
           </div>
 
           {/* Right Direct Message Form */}
-          <div className="lg:col-span-7 p-6 sm:p-9 rounded-2xl bg-slate-900/60 border border-slate-800/80 backdrop-blur-md">
-            <div className="text-xs uppercase tracking-widest font-semibold text-blue-400 mb-2 font-mono">
+          <div className="lg:col-span-7 p-6 sm:p-9 rounded-2xl bg-[#191022]/60 border border-[#372547]/80 backdrop-blur-md">
+            <div className="text-xs uppercase tracking-widest font-semibold text-[#FF4DB8] mb-2 font-mono">
               // Direct Dispatch
             </div>
             <h3 className="font-display font-bold text-2xl text-white mb-2">
               Send an Inquiry
             </h3>
-            <p className="text-[#94A3B8] text-sm mb-6">
+            <p className="text-[#CBBBD9] text-sm mb-6">
               Fill out the details below to dispatch your message directly or transmit through WhatsApp with high priority.
             </p>
 
             <form onSubmit={handleSubmit} className="space-y-4">
               <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
                 <div>
-                  <label className="block text-xs font-mono uppercase font-semibold text-slate-300 mb-2">
+                  <label className="block text-xs font-mono uppercase font-semibold text-[#E2D8EC] mb-2">
                     Your Full Name *
                   </label>
                   <input
@@ -233,12 +233,12 @@ export const ContactSection: React.FC = () => {
                     value={formData.name}
                     onChange={(e) => setFormData({ ...formData, name: e.target.value })}
                     placeholder="e.g. Tariq Al-Mansoor"
-                    className="w-full px-4 py-3 rounded-xl bg-slate-950/70 border border-slate-700/80 text-white placeholder:text-slate-500 text-sm focus:outline-none focus:border-blue-500 focus:ring-1 focus:ring-blue-500 transition-all"
+                    className="w-full px-4 py-3 rounded-xl bg-[#0F0914]/70 border border-[#4F3666]/80 text-white placeholder:text-[#9B87AD] text-sm focus:outline-none focus:border-[#FF4DB8] focus:ring-1 focus:ring-[#FF4DB8] transition-all"
                   />
                 </div>
 
                 <div>
-                  <label className="block text-xs font-mono uppercase font-semibold text-slate-300 mb-2">
+                  <label className="block text-xs font-mono uppercase font-semibold text-[#E2D8EC] mb-2">
                     Your Email Address *
                   </label>
                   <input
@@ -247,19 +247,19 @@ export const ContactSection: React.FC = () => {
                     value={formData.email}
                     onChange={(e) => setFormData({ ...formData, email: e.target.value })}
                     placeholder="name@company.com"
-                    className="w-full px-4 py-3 rounded-xl bg-slate-950/70 border border-slate-700/80 text-white placeholder:text-slate-500 text-sm focus:outline-none focus:border-blue-500 focus:ring-1 focus:ring-blue-500 transition-all"
+                    className="w-full px-4 py-3 rounded-xl bg-[#0F0914]/70 border border-[#4F3666]/80 text-white placeholder:text-[#9B87AD] text-sm focus:outline-none focus:border-[#FF4DB8] focus:ring-1 focus:ring-[#FF4DB8] transition-all"
                   />
                 </div>
               </div>
 
               <div>
-                <label className="block text-xs font-mono uppercase font-semibold text-slate-300 mb-2">
+                <label className="block text-xs font-mono uppercase font-semibold text-[#E2D8EC] mb-2">
                   Project Domain / Service Area
                 </label>
                 <select
                   value={formData.serviceInterest}
                   onChange={(e) => setFormData({ ...formData, serviceInterest: e.target.value })}
-                  className="w-full px-4 py-3 rounded-xl bg-slate-950 border border-slate-700/80 text-white text-sm focus:outline-none focus:border-blue-500 focus:ring-1 focus:ring-blue-500 transition-all"
+                  className="w-full px-4 py-3 rounded-xl bg-[#0F0914] border border-[#4F3666]/80 text-white text-sm focus:outline-none focus:border-[#FF4DB8] focus:ring-1 focus:ring-[#FF4DB8] transition-all"
                 >
                   <option value="Full-Stack Web Development">Full-Stack Web Development (React / Node / E-Commerce)</option>
                   <option value="Enterprise Network Engineering">Enterprise Network Engineering (Cisco / MikroTik / VPN)</option>
@@ -272,7 +272,7 @@ export const ContactSection: React.FC = () => {
               </div>
 
               <div>
-                <label className="block text-xs font-mono uppercase font-semibold text-slate-300 mb-2">
+                <label className="block text-xs font-mono uppercase font-semibold text-[#E2D8EC] mb-2">
                   Project Requirements / Message *
                 </label>
                 <textarea
@@ -281,14 +281,14 @@ export const ContactSection: React.FC = () => {
                   value={formData.message}
                   onChange={(e) => setFormData({ ...formData, message: e.target.value })}
                   placeholder="Outline your timeline, current architecture, and goals..."
-                  className="w-full px-4 py-3 rounded-xl bg-slate-950/70 border border-slate-700/80 text-white placeholder:text-slate-500 text-sm focus:outline-none focus:border-blue-500 focus:ring-1 focus:ring-blue-500 transition-all resize-none"
+                  className="w-full px-4 py-3 rounded-xl bg-[#0F0914]/70 border border-[#4F3666]/80 text-white placeholder:text-[#9B87AD] text-sm focus:outline-none focus:border-[#FF4DB8] focus:ring-1 focus:ring-[#FF4DB8] transition-all resize-none"
                 />
               </div>
 
               <div className="pt-2">
                 <button
                   type="submit"
-                  className="w-full py-3.5 px-6 font-semibold text-xs tracking-wider uppercase text-white bg-blue-600 hover:bg-blue-500 rounded-xl transition-all flex items-center justify-center gap-2 cursor-pointer shadow-[0_0_20px_rgba(59,130,246,0.3)] hover:shadow-[0_0_30px_rgba(59,130,246,0.5)]"
+                  className="w-full py-3.5 px-6 font-semibold text-xs tracking-wider uppercase text-white bg-[#8F1265] hover:bg-[#6E0A4C] rounded-xl transition-all flex items-center justify-center gap-2 cursor-pointer shadow-[0_0_20px_rgba(59,130,246,0.3)] hover:shadow-[0_0_30px_rgba(59,130,246,0.5)]"
                 >
                   <Send className="w-4 h-4" />
                   <span>Dispatch Message via WhatsApp</span>
@@ -296,8 +296,8 @@ export const ContactSection: React.FC = () => {
               </div>
 
               {submitted && (
-                <div className="p-3.5 rounded-xl border border-blue-500/40 bg-blue-950/40 text-slate-200 text-xs text-center flex items-center justify-center gap-2 font-mono">
-                  <ShieldCheck className="w-4 h-4 text-blue-400" />
+                <div className="p-3.5 rounded-xl border border-[#FF4DB8]/40 bg-[#3D1030]/40 text-[#FAF6FD] text-xs text-center flex items-center justify-center gap-2 font-mono">
+                  <ShieldCheck className="w-4 h-4 text-[#FF4DB8]" />
                   <span>Message formatted &amp; transferring to WhatsApp secure pipeline!</span>
                 </div>
               )}

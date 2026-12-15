@@ -2,20 +2,33 @@
 
 @layer base {
   :root {
-    --font-sans: 'Plus Jakarta Sans', 'Inter', system-ui, -apple-system, sans-serif;
-    --font-display: 'Outfit', 'Plus Jakarta Sans', system-ui, sans-serif;
-    --font-mono: 'JetBrains Mono', monospace;
+    --font-sans: 'Archivo', system-ui, -apple-system, sans-serif;
+    --font-display: 'Archivo', system-ui, -apple-system, sans-serif;
+    --font-mono: 'IBM Plex Mono', ui-monospace, monospace;
+    --color-bg: #0F0914;
+    --color-surface: #191022;
+    --color-surface-subtle: #241830;
+    --color-text: #FAF6FD;
+    --color-text-secondary: #CBBBD9;
+    --color-text-muted: #9B87AD;
+    --color-line: #372547;
+    --color-line-strong: #4F3666;
+    --color-brand: #FF4DB8;
+    --color-brand-dark: #FF7ACA;
+    --color-brand-soft: #3D1030;
+    --btn-primary-bg: #8F1265;
+    --btn-primary-hover: #6E0A4C;
   }
 
   body {
     font-family: var(--font-sans);
-    background-color: #0B0F19;
-    color: #94A3B8;
+    background-color: #0F0914;
+    color: #CBBBD9;
   }
 
   h1, h2, h3, h4, .font-display {
     font-family: var(--font-display);
-    color: #FFFFFF;
+    color: #FAF6FD;
     letter-spacing: -0.025em;
   }
 
@@ -24,43 +37,43 @@
   }
 }
 
-/* Custom Sleek Tech Scrollbar */
+/* Custom Sleek Magenta Scrollbar */
 ::-webkit-scrollbar {
   width: 6px;
 }
 ::-webkit-scrollbar-track {
-  background: #0B0F19;
+  background: #0F0914;
 }
 ::-webkit-scrollbar-thumb {
-  background: #1E293B;
+  background: #372547;
   border-radius: 3px;
 }
 ::-webkit-scrollbar-thumb:hover {
-  background: #3B82F6;
+  background: #FF4DB8;
 }
 
 /* Sleek Tech Grid Utilities */
 .bg-grid-pattern {
   background-size: 36px 36px;
-  background-image: 
-    linear-gradient(to right, rgba(255, 255, 255, 0.03) 1px, transparent 1px),
-    linear-gradient(to bottom, rgba(255, 255, 255, 0.03) 1px, transparent 1px);
+  background-image:
+    linear-gradient(to right, rgba(250, 246, 253, 0.03) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(250, 246, 253, 0.03) 1px, transparent 1px);
 }
 
 .bg-grid-blue-pattern {
   background-size: 40px 40px;
-  background-image: 
-    linear-gradient(to right, rgba(59, 130, 246, 0.05) 1px, transparent 1px),
-    linear-gradient(to bottom, rgba(59, 130, 246, 0.05) 1px, transparent 1px);
+  background-image:
+    linear-gradient(to right, rgba(255, 77, 184, 0.05) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(255, 77, 184, 0.05) 1px, transparent 1px);
 }
 
-/* Vibrant Blue Glow Accents */
+/* Magenta Glow Accents */
 .blue-glow {
-  box-shadow: 0 0 30px -5px rgba(59, 130, 246, 0.35);
+  box-shadow: 0 0 30px -5px rgba(143, 18, 101, 0.45);
 }
 
 .blue-glow-subtle {
-  box-shadow: 0 0 20px -3px rgba(59, 130, 246, 0.2);
+  box-shadow: 0 0 20px -3px rgba(255, 77, 184, 0.22);
 }
 
 /* Print Styles for Download CV */
@@ -87,5 +100,3 @@
     border: none !important;
   }
 }
-
-

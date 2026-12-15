@@ -53,27 +53,27 @@ export const CustomCursor: React.FC = () => {
     <div className="pointer-events-none fixed inset-0 z-50 overflow-hidden no-print">
       {/* Outer Follower Ring */}
       <div
-        className="fixed rounded-full border border-blue-500/70 transition-transform duration-150 ease-out will-change-transform"
+        className="fixed rounded-full border border-[#FF4DB8]/70 transition-transform duration-150 ease-out will-change-transform"
         style={{
           left: `${position.x}px`,
           top: `${position.y}px`,
           width: isHovered ? '44px' : '24px',
           height: isHovered ? '44px' : '24px',
           transform: `translate(-50%, -50%) scale(${isClicking ? 0.85 : 1})`,
-          backgroundColor: isHovered ? 'rgba(59, 130, 246, 0.12)' : 'transparent',
-          boxShadow: isHovered ? '0 0 20px rgba(59, 130, 246, 0.4)' : 'none',
+          backgroundColor: isHovered ? 'rgba(255, 77, 184, 0.12)' : 'transparent',
+          boxShadow: isHovered ? '0 0 20px rgba(255, 77, 184, 0.4)' : 'none',
         }}
       />
       {/* Inner Core Dot */}
       <div
-        className="fixed rounded-full bg-blue-500 transition-all duration-75 will-change-transform"
+        className="fixed rounded-full bg-[#E04CB0] transition-all duration-75 will-change-transform"
         style={{
           left: `${position.x}px`,
           top: `${position.y}px`,
           width: isHovered ? '6px' : '4px',
           height: isHovered ? '6px' : '4px',
           transform: 'translate(-50%, -50%)',
-          boxShadow: '0 0 10px #3b82f6',
+          boxShadow: '0 0 10px #FF4DB8',
         }}
       />
     </div>
