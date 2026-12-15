@@ -11,7 +11,6 @@ import { TestimonialsSection } from './components/TestimonialsSection';
 import { ContactSection } from './components/ContactSection';
 import { Footer } from './components/Footer';
 import { CvModal } from './components/CvModal';
-import { Chatbot } from './components/Chatbot';
 import { WhatsAppButton } from './components/WhatsAppButton';
 
 export default function App() {
@@ -64,10 +63,7 @@ export default function App() {
         <ContactSection />
       </main>
 
-      {/* Interactive AI Assistant Chatbot (Bottom Left) */}
-      <Chatbot />
-
-      {/* Floating Direct WhatsApp Button (Bottom Right) */}
+      {/* Floating Direct WhatsApp Button (Bottom Left) */}
       <WhatsAppButton />
 
       {/* Footer */}
