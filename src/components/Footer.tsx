@@ -3,7 +3,8 @@ import {
   ArrowUp, 
   Linkedin, 
   Instagram, 
-  Facebook, 
+  Facebook,
+  Github, 
   Mail, 
   Phone, 
   MapPin, 
@@ -46,6 +47,14 @@ export const Footer: React.FC = () => {
         return <Linkedin className="w-4 h-4" />;
       case 'Instagram':
         return <Instagram className="w-4 h-4" />;
+      case 'GitHub':
+        return <Github className="w-4 h-4" />;
+      case 'TikTok':
+        return (
+          <svg className="w-4 h-4" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+            <path d="M19.59 6.69a4.83 4.83 0 0 1-3.77-4.25V2h-3.45v13.67a2.89 2.89 0 0 1-2.88 2.5 2.89 2.89 0 0 1-2.89-2.89 2.89 2.89 0 0 1 2.89-2.89c.28 0 .54.04.79.1v-3.5a6.37 6.37 0 0 0-.79-.05A6.34 6.34 0 0 0 3.15 15.2a6.34 6.34 0 0 0 6.34 6.34 6.34 6.34 0 0 0 6.34-6.34V8.73a8.19 8.19 0 0 0 4.76 1.52V6.79a4.84 4.84 0 0 1-1-.1z" />
+          </svg>
+        );
       case 'Facebook':
       default:
         return <Facebook className="w-4 h-4" />;
@@ -164,7 +173,7 @@ export const Footer: React.FC = () => {
                     key={social.name}
                     href={social.url}
                     target="_blank"
-                    rel="noopener noreferrer"
+                    rel="me noopener noreferrer"
                     className="p-2.5 rounded-xl bg-[#FFFFFF]/60 border border-[#E2D8EC] text-[#4D3F59] hover:text-[#140E1A] hover:border-[#8F1265]/50 hover:bg-[#F2ECF8] transition-all"
                     aria-label={`Visit ${social.name} profile`}
                   >

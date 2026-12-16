@@ -456,6 +456,11 @@ export const SOCIAL_LINKS: SocialLink[] = [
     icon: "Linkedin"
   },
   {
+    name: "GitHub",
+    url: "https://github.com/sharifulisrayhan-coder",
+    icon: "Github"
+  },
+  {
     name: "Instagram",
     url: "https://www.instagram.com/shariful_rayhan",
     icon: "Instagram"
@@ -464,5 +469,10 @@ export const SOCIAL_LINKS: SocialLink[] = [
     name: "Facebook",
     url: "https://www.facebook.com/sharifullrayhan",
     icon: "Facebook"
+  },
+  {
+    name: "TikTok",
+    url: "https://www.tiktok.com/@shariful_rayhan_",
+    icon: "TikTok"
   }
 ];
