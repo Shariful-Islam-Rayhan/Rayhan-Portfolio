@@ -479,5 +479,15 @@ export const SOCIAL_LINKS: SocialLink[] = [
     name: "X",
     url: "https://x.com/Sharifulzz",
     icon: "X"
+  },
+  {
+    name: "Medium",
+    url: "https://medium.com/@sharifulrayhan27",
+    icon: "Medium"
+  },
+  {
+    name: "About.me",
+    url: "https://about.me/sharifulislamrayhan",
+    icon: "User"
   }
 ];
