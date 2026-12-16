@@ -7,7 +7,8 @@ import {
   Github,
   User,
   Youtube,
-  Code2, 
+  Code2,
+  Briefcase, 
   Mail, 
   Phone, 
   MapPin, 
@@ -76,6 +77,8 @@ export const Footer: React.FC = () => {
         return <Youtube className="w-4 h-4" />;
       case 'DEV':
         return <Code2 className="w-4 h-4" />;
+      case 'Crunchbase':
+        return <Briefcase className="w-4 h-4" />;
       case 'Facebook':
       default:
         return <Facebook className="w-4 h-4" />;

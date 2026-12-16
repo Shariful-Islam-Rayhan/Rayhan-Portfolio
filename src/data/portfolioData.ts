@@ -499,5 +499,10 @@ export const SOCIAL_LINKS: SocialLink[] = [
     name: "DEV",
     url: "https://dev.to/sharifulislamrayhan",
     icon: "Code2"
+  },
+  {
+    name: "Crunchbase",
+    url: "https://www.crunchbase.com/person/shariful-islam-rayhan",
+    icon: "Briefcase"
   }
 ];
