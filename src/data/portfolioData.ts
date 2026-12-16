@@ -474,5 +474,10 @@ export const SOCIAL_LINKS: SocialLink[] = [
     name: "TikTok",
     url: "https://www.tiktok.com/@shariful_rayhan_",
     icon: "TikTok"
+  },
+  {
+    name: "X",
+    url: "https://x.com/Sharifulzz",
+    icon: "X"
   }
 ];
