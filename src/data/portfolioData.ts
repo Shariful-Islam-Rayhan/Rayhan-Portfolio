@@ -489,5 +489,10 @@ export const SOCIAL_LINKS: SocialLink[] = [
     name: "About.me",
     url: "https://about.me/sharifulislamrayhan",
     icon: "User"
+  },
+  {
+    name: "YouTube",
+    url: "https://www.youtube.com/@shariful_islam_rayhan",
+    icon: "Youtube"
   }
 ];

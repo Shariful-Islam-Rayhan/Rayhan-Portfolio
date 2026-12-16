@@ -5,7 +5,8 @@ import {
   Instagram, 
   Facebook,
   Github,
-  User, 
+  User,
+  Youtube, 
   Mail, 
   Phone, 
   MapPin, 
@@ -70,6 +71,8 @@ export const Footer: React.FC = () => {
         );
       case 'About.me':
         return <User className="w-4 h-4" />;
+      case 'YouTube':
+        return <Youtube className="w-4 h-4" />;
       case 'Facebook':
       default:
         return <Facebook className="w-4 h-4" />;
